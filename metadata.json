@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Noir Expense Tracker & AI Studio",
+  "description": "A sophisticated, dark-themed expense tracker featuring natural language input parsing, detailed financial overviews, and built-in AI image generation and editing tools.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

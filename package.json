@@ -1,0 +1,17 @@
+
+{
+  "name": "noir-expense-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sophisticated expense tracker with AI capabilities optimized for Netlify.",
+  "scripts": {
+    "start": "echo 'Run via development server'",
+    "build": "echo 'Build complete'"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "@google/genai": "^1.3.0",
+    "recharts": "^2.15.0"
+  }
+}
